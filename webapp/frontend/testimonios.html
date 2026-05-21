@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonios - Veterinaria & Spa Marilú</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .stars { color: #FBC02D; font-size: 20px; letter-spacing: 2px; margin-bottom: 8px; }
+        .testimonial-card { margin-bottom: 24px; break-inside: avoid; }
+        .masonry { column-count: 3; column-gap: 24px; margin-top: 48px; }
+        @media (max-width: 992px) { .masonry { column-count: 2; } }
+        @media (max-width: 768px) { .masonry { column-count: 1; } }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <h2 style="color: var(--primary); margin:0;">Veterinaria & Spa Marilú</h2>
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="testimonios.html" class="active">Testimonios</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="#" class="btn btn-primary" data-service="Cita General">Agendar Cita</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="section-padding" style="background-color: var(--surface);">
+        <div class="container grid-12" style="align-items: center;">
+            <div style="grid-column: span 6;">
+                <span style="background-color: #FFF3E0; color: #EF6C00; padding: 4px 12px; border-radius: 16px; font-weight: 600; font-size: 12px; display: inline-block; margin-bottom: 16px;">⭐ Calificación 4.3/5 en atención y cuidado</span>
+                <h1 class="display-lg">Historias de <span style="color: var(--primary);">Confianza</span><br>y Cariño</h1>
+                <p class="body-lg" style="color: var(--on-surface-variant); margin-top: 16px; margin-bottom: 32px;">En Veterinaria & Spa Marilú, cada mascota es tratada como familia. Lee las experiencias de quienes han confiado la salud y el bienestar de sus mejores amigos en nuestras manos expertas.</p>
+                <a href="#" class="btn btn-primary">Ver Reseñas</a>
+            </div>
+            <div style="grid-column: span 6;">
+                <div style="width: 100%; height: 350px; background-color: var(--surface-dim); border-radius: var(--rounded-lg); display: flex; align-items: flex-end; padding: 24px; position: relative;">
+                    <div style="background-color: white; border-radius: var(--rounded-lg); padding: 12px 24px; display: flex; align-items: center; gap: 16px; box-shadow: var(--shadow-low);">
+                        <div style="width: 32px; height: 32px; border-radius: 50%; background-color: #A3F69C; display: flex; justify-content: center; align-items: center; color: #1B6D24;">♡</div>
+                        <div>
+                            <strong style="color: var(--on-surface); display: block; font-size: 14px;">+500</strong>
+                            <span class="caption" style="color: var(--on-surface-variant);">Pacientes Felices</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Testimonials -->
+    <section class="section-padding" style="background-color: var(--background);">
+        <div class="container">
+            <h2 class="headline-lg" style="text-align: center; margin-bottom: 8px;">Pacientes Destacados</h2>
+            <p class="body-md" style="text-align: center; color: var(--on-surface-variant); margin-bottom: 48px;">Conoce a algunos de nuestros visitantes más valientes y consentidos, y descubre cómo hemos mejorado su calidad de vida.</p>
+
+            <div class="card" style="margin-bottom: 32px;">
+                <div class="grid-12" style="align-items: center;">
+                    <div style="grid-column: span 4; display: flex; justify-content: center;">
+                        <div style="width: 200px; height: 200px; border-radius: 50%; background-color: var(--surface-dim);"></div>
+                    </div>
+                    <div style="grid-column: span 8;">
+                        <div class="stars">★★★★★</div>
+                        <h3 class="headline-md">"Una emergencia resuelta con empatía"</h3>
+                        <p class="body-md" style="color: var(--on-surface-variant); font-style: italic; margin-top: 16px; margin-bottom: 24px;">"Llevé a Max de madrugada tras una reacción alérgica severa. El equipo no solo fue rápido y profesional, sino que me mantuvieron tranquila en todo momento. Las instalaciones estaban impecables y el trato fue excepcionalmente humano. Hoy Max está perfectamente gracias a ellos."</p>
+                        <div style="display: flex; gap: 16px; align-items: center;">
+                            <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #E0E3E5; display: flex; justify-content: center; align-items: center; font-weight: bold; color: var(--on-surface-variant);">CM</div>
+                            <div>
+                                <strong style="color: var(--on-surface); font-size: 14px; display: block;">Familia Martínez</strong>
+                                <span class="caption" style="color: var(--on-surface-variant);">Dueños de Max (Mestizo)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-bottom: 32px;">
+                <div class="grid-12" style="align-items: center;">
+                    <div style="grid-column: span 8; order: 2;">
+                        <div class="stars">★★★★★</div>
+                        <h3 class="headline-md">"El spa favorito de Luna"</h3>
+                        <p class="body-md" style="color: var(--on-surface-variant); font-style: italic; margin-top: 16px; margin-bottom: 24px;">"Luna es una gatita muy nerviosa, pero el área de spa aquí es un oasis. Los estilistas tienen una paciencia increíble y utilizan productos que dejan su pelaje hermoso. Me encanta que separan las áreas de gatos y perros para reducir su estrés. Un servicio de primer nivel."</p>
+                        <div style="display: flex; gap: 16px; align-items: center;">
+                            <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #E0E3E5; display: flex; justify-content: center; align-items: center; font-weight: bold; color: var(--on-surface-variant);">AG</div>
+                            <div>
+                                <strong style="color: var(--on-surface); font-size: 14px; display: block;">Andrea Gómez</strong>
+                                <span class="caption" style="color: var(--on-surface-variant);">Dueña de Luna (Persa)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="grid-column: span 4; display: flex; justify-content: center; order: 1;">
+                        <div style="width: 200px; height: 200px; border-radius: 50%; background-color: var(--surface-dim);"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Reviews (Dynamically Loaded) -->
+    <section class="section-padding" style="background-color: var(--surface);">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: flex-end;">
+                <div>
+                    <h2 class="headline-lg">Lo que dice nuestra comunidad</h2>
+                    <p class="body-md" style="color: var(--on-surface-variant);">Valoramos cada comentario que nos ayuda a mejorar nuestro servicio día a día.</p>
+                </div>
+                <div style="background-color: #E0E3E5; padding: 8px 16px; border-radius: var(--rounded-lg); display: flex; align-items: center; gap: 16px;">
+                    <strong style="font-size: 24px; color: var(--primary);">4.3</strong>
+                    <div>
+                        <div class="stars" style="margin: 0; font-size: 16px;">★★★★☆</div>
+                        <span class="caption">Basado en 128 reseñas</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dynamic content will be loaded here -->
+            <div id="testimonials-list" class="masonry">
+                <!-- Fallback Loading text -->
+                <p>Cargando reseñas...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section-padding" style="background-color: var(--background);">
+        <div class="container">
+            <div style="background-color: var(--primary); border-radius: var(--rounded-lg); padding: var(--spacing-xl); text-align: center; color: white; box-shadow: var(--shadow-hover);">
+                <div style="font-size: 40px; margin-bottom: 16px;">🐾</div>
+                <h2 class="display-lg" style="color: white; margin-bottom: 24px;">Únete a nuestra familia de<br>pacientes felices</h2>
+                <p class="body-lg" style="max-width: 600px; margin: 0 auto 32px auto; opacity: 0.9;">Ya sea para un chequeo de rutina, un día de spa relajante o una atención médica especializada, estamos listos para recibir a tu mascota con los brazos abiertos.</p>
+                <div style="display: flex; gap: 16px; justify-content: center;">
+                    <a href="#" class="btn" style="background-color: white; color: var(--primary);">Agendar Primera Consulta</a>
+                    <a href="contacto.html" class="btn" style="border: 1px solid white; color: white; background: transparent;">Dejar una Reseña</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="margin-top: 0;">
+        <div class="container grid-12">
+            <div style="grid-column: span 4;">
+                <h3 style="color: var(--primary);">Veterinaria & Spa Marilú</h3>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

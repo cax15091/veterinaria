@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Veterinaria & Spa Marilú</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <h2 style="color: var(--primary); margin:0;">Veterinaria & Spa Marilú</h2>
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="testimonios.html">Testimonios</a>
+                <a href="contacto.html" class="active">Contacto</a>
+                <a href="#" class="btn btn-primary" data-service="Cita General">Agendar Cita</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Emergency Banner -->
+    <div style="background-color: #FFCDD2; text-align: center; padding: 12px; color: #B71C1C; font-weight: 600;">
+        Para asistencia inmediata o situaciones críticas fuera de horario, llame sin dudarlo: <a href="tel:5555673170" style="color: #B71C1C;">55 5567 3170</a>
+    </div>
+
+    <!-- Contact Info & Map -->
+    <section class="section-padding" style="background-color: var(--surface);">
+        <div class="container grid-12">
+            
+            <!-- Info -->
+            <div class="card" style="grid-column: span 6;">
+                <h3 class="headline-md" style="color: var(--primary); margin-bottom: var(--spacing-lg);">Estamos para escucharte</h3>
+                <p class="body-md" style="color: var(--on-surface-variant); margin-bottom: var(--spacing-xl);">Confianza y cariño en cada consulta. Visítanos o comunícate con nosotros para agendar tu próxima cita.</p>
+                
+                <div style="display: flex; gap: 16px; margin-bottom: 24px;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #E3F2FD; color: var(--primary); display: flex; justify-content: center; align-items: center;">📍</div>
+                    <div>
+                        <strong style="color: var(--on-surface);">Dirección</strong>
+                        <p class="body-md" style="color: var(--on-surface-variant); margin: 0;">Ing. Carlos Daza 172,<br>Ciudad de México, CDMX</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 16px; margin-bottom: 24px;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #E3F2FD; color: var(--primary); display: flex; justify-content: center; align-items: center;">📞</div>
+                    <div>
+                        <strong style="color: var(--on-surface);">Teléfono Principal</strong>
+                        <p class="body-md" style="color: var(--on-surface-variant); margin: 0;">55 5567 3170</p>
+                    </div>
+                </div>
+
+                <div style="display: flex; gap: 16px;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background-color: #E3F2FD; color: var(--primary); display: flex; justify-content: center; align-items: center;">✉️</div>
+                    <div>
+                        <strong style="color: var(--on-surface);">Correo Electrónico</strong>
+                        <p class="body-md" style="color: var(--on-surface-variant); margin: 0;">contacto@veterinariamarilu.mx</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map iframe -->
+            <div style="grid-column: span 6;">
+                <div style="width: 100%; height: 100%; min-height: 350px; border-radius: var(--rounded-lg); overflow: hidden; box-shadow: var(--shadow-low);">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.6106631484177!2d-99.1415277!3d19.4292723!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f8d4847e09ef%3A0xc62261a29352e00f!2sIng.%20Carlos%20Daza%20172%2C%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses!2smx!4v1716301234567!5m2!1ses!2smx" width="100%" height="100%" style="border:0; min-height:350px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="section-padding" style="background-color: var(--background);">
+        <div class="container grid-12">
+            <!-- Form -->
+            <div class="card" style="grid-column: span 8;">
+                <h3 class="headline-md" style="margin-bottom: var(--spacing-sm);">Envíanos un mensaje</h3>
+                <p class="body-md" style="color: var(--on-surface-variant); margin-bottom: var(--spacing-lg);">Para consultas generales, dudas sobre servicios de spa o para agendar una cita de rutina, completa el formulario y nos comunicaremos contigo a la brevedad.</p>
+                
+                <form id="contact-form">
+                    <div class="grid-12" style="gap: 16px;">
+                        <div style="grid-column: span 6;" class="form-group">
+                            <label class="form-label" for="name">Nombre Completo</label>
+                            <input type="text" id="name" class="form-control" placeholder="Ej. Ana García" required>
+                        </div>
+                        <div style="grid-column: span 6;" class="form-group">
+                            <label class="form-label" for="petName">Nombre de tu Mascota</label>
+                            <input type="text" id="petName" class="form-control" placeholder="Ej. Firulais">
+                        </div>
+                        <div style="grid-column: span 6;" class="form-group">
+                            <label class="form-label" for="phone">Teléfono</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="10 dígitos" required>
+                        </div>
+                        <div style="grid-column: span 6;" class="form-group">
+                            <label class="form-label" for="service">Servicio de Interés</label>
+                            <select id="service" class="form-control">
+                                <option value="Consulta General">Consulta General</option>
+                                <option value="Vacunación">Vacunación</option>
+                                <option value="Estética y Spa">Estética y Spa</option>
+                                <option value="Cirugía">Cirugía</option>
+                            </select>
+                        </div>
+                        <div style="grid-column: span 12;" class="form-group">
+                            <label class="form-label" for="message">Mensaje</label>
+                            <textarea id="message" class="form-control" rows="4" placeholder="¿En qué podemos ayudarte?"></textarea>
+                        </div>
+                        <div style="grid-column: span 12;">
+                            <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: var(--rounded-md);">Enviar Mensaje</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Side Cards -->
+            <div style="grid-column: span 4; display: flex; flex-direction: column; gap: var(--spacing-lg);">
+                <div class="card" style="background-color: #A3F69C; border: none; cursor: pointer;" onclick="window.open('https://wa.me/525555673170', '_blank')">
+                    <div style="display: flex; gap: 16px; align-items: center;">
+                        <div style="width: 48px; height: 48px; border-radius: 50%; background-color: white; display: flex; justify-content: center; align-items: center; color: #1B6D24; font-size: 24px;">💬</div>
+                        <div>
+                            <strong style="color: #002204; display: block; font-size: 16px;">Escríbenos por WhatsApp</strong>
+                            <p class="caption" style="color: #005312; margin: 0;">Respuestas rápidas para dudas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <strong style="color: var(--on-surface); display: flex; align-items: center; gap: 8px; margin-bottom: 16px;"><span style="color: var(--primary);">🕒</span> Horario de Atención</strong>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <span class="body-md" style="color: var(--on-surface-variant);">Lunes - Viernes</span>
+                        <strong class="body-md">9:00 AM - 8:00 PM</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                        <span class="body-md" style="color: var(--on-surface-variant);">Sábado</span>
+                        <strong class="body-md">9:00 AM - 4:00 PM</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between;">
+                        <span class="body-md" style="color: var(--on-surface-variant);">Domingo</span>
+                        <strong class="body-md" style="color: #C62828;">Solo Emergencias</strong>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div style="display: flex; gap: 16px;">
+                        <div style="font-weight: bold; color: var(--primary); font-size: 24px;">P</div>
+                        <div>
+                            <strong style="color: var(--on-surface);">Estacionamiento Disponible</strong>
+                            <p class="caption" style="color: var(--on-surface-variant); margin-top: 4px;">Contamos con lugares de estacionamiento exclusivos para clientes justo al frente de la clínica para su mayor comodidad y seguridad al descender con su mascota.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container grid-12">
+            <div style="grid-column: span 4;">
+                <h3 style="color: var(--primary);">Veterinaria & Spa Marilú</h3>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

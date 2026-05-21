@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria & Spa Marilú</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Specific styles for index.html additions */
+        .instalacion-card { position: relative; height: 250px; border-radius: var(--rounded-lg); overflow: hidden; }
+        .instalacion-card img { width: 100%; height: 100%; object-fit: cover; }
+        .instalacion-card .overlay { position: absolute; bottom: 0; left: 0; right: 0; padding: 24px; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); color: white; }
+        
+        .faq-item { border: 1px solid var(--surface-dim); border-radius: var(--rounded-md); margin-bottom: 16px; background-color: white; }
+        .faq-question { padding: 24px; font-weight: 600; color: var(--on-surface); display: flex; justify-content: space-between; cursor: pointer; }
+        .faq-answer { padding: 0 24px 24px 24px; color: var(--on-surface-variant); }
+        .stars { color: #FBC02D; font-size: 20px; letter-spacing: 2px; margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <h2 style="color: var(--primary); margin:0;">Veterinaria & Spa Marilú</h2>
+            <div class="nav-links">
+                <a href="index.html" class="active">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="testimonios.html">Testimonios</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="https://wa.me/525555673170" class="btn btn-outline" style="border:none; background: #E3F2FD; display:flex; gap:8px;" target="_blank">💬 WhatsApp</a>
+                <a href="#" class="btn btn-primary" data-service="Cita General">Agendar Cita</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section-padding" style="background-color: var(--surface);">
+        <div class="container grid-12" style="align-items: center;">
+            <div style="grid-column: span 6;">
+                <h1 class="display-lg" style="color: var(--on-surface);">
+                    El cuidado más <span style="color: var(--primary);">profesional</span> y <span style="color: var(--tertiary-container);">cariñoso</span> para tu mejor amigo.
+                </h1>
+                <p class="body-lg" style="margin: var(--spacing-md) 0; color: var(--on-surface-variant);">
+                    En Veterinaria & Spa Marilú, tratamos a tu mascota como parte de nuestra familia. Más de 10 años de experiencia cuidando peluditos en la CDMX con un enfoque en confianza, higiene y cariño.
+                </p>
+                <div style="display: flex; gap: var(--spacing-md); margin-bottom: 24px;">
+                    <a href="#" class="btn btn-cta" data-service="Cita General">Agenda una Cita</a>
+                    <a href="https://wa.me/525555673170" class="btn btn-outline" target="_blank">Escríbenos por WhatsApp</a>
+                </div>
+                <div style="display: flex; gap: 16px;">
+                    <span class="caption" style="background-color: #E3F2FD; color: var(--primary); padding: 4px 12px; border-radius: 16px;">🩺 Atención Profesional</span>
+                    <span class="caption" style="background-color: #E3F2FD; color: var(--primary); padding: 4px 12px; border-radius: 16px;">🛁 Servicio de Spa Premium</span>
+                </div>
+            </div>
+            <div style="grid-column: span 6; display: flex; justify-content: center; position: relative;">
+                <div style="width: 100%; height: 500px; border-radius: var(--rounded-lg); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; box-shadow: var(--shadow-low); position: relative;">
+                    <img src="assets/hero_veterinary_1779399707149.png" alt="Veterinaria examinando mascota" style="width:100%; height:100%; object-fit:cover; position:absolute; top:0; left:0; z-index:1;">
+                    <div style="background-color: white; padding: 16px; border-radius: var(--rounded-lg); margin-bottom: 24px; display: flex; gap: 16px; align-items: center; z-index:2; margin-right: auto; margin-left: 24px;">
+                        <div style="width: 40px; height: 40px; border-radius: 50%; background-color: var(--primary); color: white; display: flex; justify-content: center; align-items: center;">♡</div>
+                        <div>
+                            <h4 style="margin:0; color: var(--on-surface);">5,000+</h4>
+                            <p class="caption" style="margin:0; color: var(--on-surface-variant);">Mascotas Felices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Summary -->
+    <section class="section-padding" style="background-color: white; text-align: center;">
+        <div class="container">
+            <h2 class="headline-lg">Nuestros Servicios</h2>
+            <p class="body-md" style="color: var(--on-surface-variant); margin-bottom: var(--spacing-xl);">Atención integral en un ambiente limpio, seguro y lleno de cariño.</p>
+            
+            <div class="grid-12">
+                <div class="card" style="grid-column: span 4; text-align: left;">
+                    <div style="width: 48px; height: 48px; background-color: #E3F2FD; border-radius: var(--rounded-full); display: flex; justify-content: center; align-items: center; margin-bottom: 16px; color: var(--primary); font-size:24px;">🩺</div>
+                    <h3 class="headline-md" style="color: var(--on-surface);">Consulta Veterinaria</h3>
+                    <p class="body-md" style="color: var(--on-surface-variant); margin-bottom: 16px;">Diagnósticos precisos para su tranquilidad y la salud óptima de su mascota.</p>
+                    <a href="servicios.html" style="color: var(--primary); font-weight: 600; text-decoration: none;">Saber más →</a>
+                </div>
+                
+                <div class="card" style="grid-column: span 4; text-align: left;">
+                    <div style="width: 48px; height: 48px; background-color: #E8F5E9; border-radius: var(--rounded-full); display: flex; justify-content: center; align-items: center; margin-bottom: 16px; color: var(--secondary); font-size:24px;">💉</div>
+                    <h3 class="headline-md" style="color: var(--on-surface);">Vacunación</h3>
+                    <p class="body-md" style="color: var(--on-surface-variant); margin-bottom: 16px;">Prevención es amor. Esquemas completos de vacunación y desparasitación.</p>
+                    <a href="servicios.html" style="color: var(--primary); font-weight: 600; text-decoration: none;">Saber más →</a>
+                </div>
+
+                <div class="card" style="grid-column: span 4; text-align: left;">
+                    <div style="width: 48px; height: 48px; background-color: #FFF3E0; border-radius: var(--rounded-full); display: flex; justify-content: center; align-items: center; margin-bottom: 16px; color: var(--tertiary-container); font-size:24px;">✂️</div>
+                    <h3 class="headline-md" style="color: var(--on-surface);">Estética y Spa</h3>
+                    <p class="body-md" style="color: var(--on-surface-variant); margin-bottom: 16px;">Baños relajantes, cortes con estilo y cuidado del pelaje con productos premium.</p>
+                    <a href="servicios.html" style="color: var(--primary); font-weight: 600; text-decoration: none;">Saber más →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding" style="background-color: var(--background);">
+        <div class="container grid-12" style="align-items: center;">
+            <div style="grid-column: span 6;">
+                <h2 class="headline-lg">¿Por qué elegirnos?</h2>
+                <p class="body-md" style="color: var(--on-surface-variant); margin-bottom: var(--spacing-lg);">
+                    En Veterinaria & Spa Marilú combinamos nuestra pasión por los animales con los más altos estándares de higiene y profesionalismo.
+                </p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+                    <div style="display: flex; gap: 12px; align-items: flex-start;">
+                        <div style="width: 32px; height: 32px; background: var(--primary); color: white; border-radius: 8px; display: flex; justify-content: center; align-items: center;">⭐</div>
+                        <div>
+                            <strong style="color: var(--on-surface);">10+ Años de Experiencia</strong>
+                            <p class="caption" style="color: var(--on-surface-variant);">Cuidando de tu familia.</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 12px; align-items: flex-start;">
+                        <div style="width: 32px; height: 32px; background: #A3F69C; color: #1B6D24; border-radius: 8px; display: flex; justify-content: center; align-items: center;">🐾</div>
+                        <div>
+                            <strong style="color: var(--on-surface);">5,000+ Mascotas Felices</strong>
+                            <p class="caption" style="color: var(--on-surface-variant);">Clientes satisfechos.</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 12px; align-items: flex-start;">
+                        <div style="width: 32px; height: 32px; background: #FFCDD2; color: #C62828; border-radius: 8px; display: flex; justify-content: center; align-items: center;">🚨</div>
+                        <div>
+                            <strong style="color: var(--on-surface);">Atención 24/7</strong>
+                            <p class="caption" style="color: var(--on-surface-variant);">Para emergencias médicas.</p>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 12px; align-items: flex-start;">
+                        <div style="width: 32px; height: 32px; background: #D7CCC8; color: #5D4037; border-radius: 8px; display: flex; justify-content: center; align-items: center;">✨</div>
+                        <div>
+                            <strong style="color: var(--on-surface);">Higiene Impecable</strong>
+                            <p class="caption" style="color: var(--on-surface-variant);">Instalaciones esterilizadas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="grid-column: span 6;">
+                <div style="width: 100%; height: 400px; border-radius: var(--rounded-lg); overflow: hidden; box-shadow: var(--shadow-low);">
+                    <img src="assets/clinic_interior_1779399840343.png" alt="Interior de la clínica" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section-padding" style="background-color: var(--surface);">
+        <div class="container">
+            <h2 class="headline-lg" style="text-align: center;">Lo que dicen nuestras familias</h2>
+            <p class="body-md" style="color: var(--on-surface-variant); text-align: center; margin-bottom: var(--spacing-xl);">La confianza de nuestros clientes es nuestro mayor orgullo.</p>
+            <div class="grid-12" id="testimonials-list">
+                <!-- Testimonials will be loaded via JS, but we place a fallback grid here just in case -->
+                <div class="card" style="grid-column: span 4;">
+                    <div class="stars">★★★★★</div>
+                    <p class="body-md" style="color: var(--on-surface-variant); font-style: italic;">"Excelente servicio, salvaron a mi perrito de una emergencia a las 2 AM."</p>
+                    <div style="margin-top: 16px;">
+                        <strong style="color: var(--on-surface);">Ana García</strong><br>
+                        <span class="caption" style="color: var(--on-surface-variant);">Mamá de "Max"</span>
+                    </div>
+                </div>
+                <div class="card" style="grid-column: span 4;">
+                    <div class="stars">★★★★★</div>
+                    <p class="body-md" style="color: var(--on-surface-variant); font-style: italic;">"Llevo a mis dos gatos al servicio de spa y siempre regresan hermosos."</p>
+                    <div style="margin-top: 16px;">
+                        <strong style="color: var(--on-surface);">Roberto Méndez</strong><br>
+                        <span class="caption" style="color: var(--on-surface-variant);">Papá de "Luna" y "Sol"</span>
+                    </div>
+                </div>
+                <div class="card" style="grid-column: span 4;">
+                    <div class="stars">★★★★★</div>
+                    <p class="body-md" style="color: var(--on-surface-variant); font-style: italic;">"Las instalaciones son de primera. Me da mucha tranquilidad que te explican todo."</p>
+                    <div style="margin-top: 16px;">
+                        <strong style="color: var(--on-surface);">Carmen Ruiz</strong><br>
+                        <span class="caption" style="color: var(--on-surface-variant);">Mamá de "Rocky"</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nuestras Instalaciones y Trabajo -->
+    <section class="section-padding" style="background-color: var(--background);">
+        <div class="container">
+            <h2 class="headline-lg" style="text-align: center;">Nuestras Instalaciones y Trabajo</h2>
+            <p class="body-md" style="color: var(--on-surface-variant); text-align: center; margin-bottom: var(--spacing-xl);">Conoce el entorno seguro y amoroso que le espera a tu mascota.</p>
+            
+            <div class="grid-12">
+                <div style="grid-column: span 4;" class="instalacion-card">
+                    <img src="assets/instalacion_consultas_1779400059434.png" alt="Consultas Profesionales">
+                    <div class="overlay">
+                        <h3 class="headline-md" style="color: white; margin: 0;">Consultas Profesionales</h3>
+                    </div>
+                </div>
+                <div style="grid-column: span 4;" class="instalacion-card">
+                    <img src="assets/instalacion_estetica_1779400221912.png" alt="Estética Premium">
+                    <div class="overlay">
+                        <h3 class="headline-md" style="color: white; margin: 0;">Estética Premium</h3>
+                    </div>
+                </div>
+                <div style="grid-column: span 4;" class="instalacion-card">
+                    <img src="assets/clinic_interior_1779399840343.png" alt="Instalaciones de Vanguardia">
+                    <div class="overlay">
+                        <h3 class="headline-md" style="color: white; margin: 0;">Instalaciones de Vanguardia</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes -->
+    <section class="section-padding" style="background-color: white;">
+        <div class="container">
+            <h2 class="headline-lg" style="text-align: center; margin-bottom: var(--spacing-xl);">Preguntas Frecuentes</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Cuáles son sus horarios de atención?</span>
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer">Atendemos consultas normales de Lunes a Sábado de 9:00 a 20:00. Para emergencias, contamos con un médico de guardia las 24 horas todos los días, llamando a nuestro número directo.</div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Qué vacunas necesita mi cachorro?</span>
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer">Dependiendo de la edad y estilo de vida, normalmente iniciamos a las 6 semanas con la vacuna múltiple y desparasitación, seguida de refuerzos. Agenda una primera consulta para hacerle su carnet personalizado.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Cuánto cuesta el servicio de estética?</span>
+                        <span>▼</span>
+                    </div>
+                    <div class="faq-answer">Los precios varían dependiendo del tamaño de tu mascota, tipo de pelaje y el servicio específico que necesite (baño normal, corte especial, spa). Contáctanos por WhatsApp para darte una cotización precisa.</div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section-padding" style="background-color: var(--primary);">
+        <div class="container" style="text-align: center; color: white;">
+            <h2 class="display-lg" style="color: white; margin-bottom: 24px;">Tu mascota merece el<br>mejor cuidado.</h2>
+            <div style="display: flex; gap: 16px; justify-content: center; align-items: center;">
+                <a href="#" class="btn btn-cta" data-service="Cita General">Agendar Cita Ahora</a>
+                <a href="https://wa.me/525555673170" class="btn" style="background-color: white; color: var(--primary); font-weight: bold;" target="_blank">💬 WhatsApp Directo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="margin-top: 0; background-color: var(--surface-container-high);">
+        <div class="container grid-12">
+            <div style="grid-column: span 4;">
+                <h3 style="color: var(--primary);">Veterinaria & Spa Marilú</h3>
+                <p class="caption" style="color: var(--on-surface-variant);">Confianza y cariño para tu mascota. El cuidado más profesional y empático en la Ciudad de México.</p>
+                <p class="caption" style="margin-top: 16px; color: var(--on-surface-variant);">© 2024 Veterinaria & Spa Marilú.<br>Ing. Carlos Daza 172, CDMX.<br>Tel: 55 5567 3170. Abierto de Lun-Sáb 9:00-20:00.</p>
+            </div>
+            <div style="grid-column: span 4;">
+                <h4 style="color: var(--on-surface);">Enlaces Rápidos</h4>
+                <ul style="list-style: none; padding: 0;" class="caption">
+                    <li style="margin-bottom: 8px;"><a href="index.html" style="color: var(--on-surface-variant); text-decoration: none;">Inicio</a></li>
+                    <li style="margin-bottom: 8px;"><a href="servicios.html" style="color: var(--on-surface-variant); text-decoration: none;">Servicios</a></li>
+                    <li style="margin-bottom: 8px;"><a href="contacto.html" style="color: var(--on-surface-variant); text-decoration: none;">Contacto</a></li>
+                </ul>
+            </div>
+            <div style="grid-column: span 4;">
+                <h4 style="color: var(--on-surface);">Legal</h4>
+                <ul style="list-style: none; padding: 0;" class="caption">
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: var(--on-surface-variant); text-decoration: none;">Aviso de Privacidad</a></li>
+                    <li style="margin-bottom: 8px;"><a href="#" style="color: var(--on-surface-variant); text-decoration: none;">Términos y Condiciones</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        // Simple FAQ toggle logic
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const answer = item.nextElementSibling;
+                if(answer.style.display === 'none' || !answer.style.display) {
+                    answer.style.display = 'block';
+                } else {
+                    answer.style.display = 'none';
+                }
+            });
+            // Hide answers by default
+            item.nextElementSibling.style.display = 'none';
+        });
+    </script>
+</body>
+</html>
