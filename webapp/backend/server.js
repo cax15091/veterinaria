@@ -58,9 +58,13 @@ app.post('/api/appointments', (req, res) => {
     );
 });
 
-// Serve frontend files (assuming they are in ../frontend)
+// Serve frontend files locally (assuming they are in ../frontend)
 app.use(express.static(path.join(__dirname, '../frontend')));
 
-app.listen(PORT, () => {
-    console.log(`Server is running on http://localhost:${PORT}`);
-});
+if (process.env.NODE_ENV !== 'production' && !process.env.VERCEL) {
+    app.listen(PORT, () => {
+        console.log(`Server is running on http://localhost:${PORT}`);
+    });
+}
+
+module.exports = app;

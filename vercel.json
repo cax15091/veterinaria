@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "webapp/backend/server.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "webapp/frontend/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/webapp/backend/server.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/webapp/frontend/$1"
+    }
+  ]
+}
